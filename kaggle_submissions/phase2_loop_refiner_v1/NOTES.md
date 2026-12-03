@@ -1,8 +1,7 @@
-# Phase 2/3 — loop_refiner_v1 (Tejas, Architecture 2)
+# Phase 2/3 — loop_refiner_v1
 
 **Architecture type:** Asymmetric `LoopAgent` Refine-and-Complete  
 **Status:** Built & locally validated; ready for Kaggle val18/val32 dry-run and LB submission.  
-**Owner:** Tejas Nandkishor Sawant
 
 ---
 
@@ -45,8 +44,8 @@ Directly targets the exact failure modes measured in `logs/experiments/error_ana
 4. **Zero scratch-file pollution by construction:**
    Neither sub-agent has `write_file`, and Stage 2 checks `git status --short` before `submit_patch`.
 
-## Distinct From All Teammates & Tejas Arch 1
-- **vs Tejas Arch 1 (`phase2_verify_loop_v1_6min`):** Arch 1 was a single `LlmAgent` on `fast_v4` (6m/30/think 512) using `/tmp/repro_verify.py`. Arch 2 uses ADK `LoopAgent` + asymmetric thinking (2048→4096) + Budget-Fit 8m/28 envelope + structural sibling sweep + strictly inline verification.
+## Distinct From Architecture 1
+- **vs Architecture 1 (`phase2_verify_loop_v1_6min`):** Architecture 1 was a single `LlmAgent` on `fast_v4` (6m/30/think 512) using `/tmp/repro_verify.py`. Arch 2 uses ADK `LoopAgent` + asymmetric thinking (2048→4096) + Budget-Fit 8m/28 envelope + structural sibling sweep + strictly inline verification.
 - **vs `pipeline_v1`:** 3-stage `locator → fixer → reviewer` split localization (already 91% solved) and paid 3× overhead. Here Stage 1 both localizes and edits cleanly; Stage 2 is a bounded `LoopAgent` focused on sibling completion + inline spec repair.
 - **vs `critic_v1`:** Used optional `agent_tool` (empty conversation history, 7/17 polluted). Here `LoopAgent` runs unconditionally after Stage 1 and can directly repair and re-verify.
 - **vs Prathamesh `diffguard_v1`:** 2-stage `SequentialAgent` focused only on diff hygiene/cleanup; no `LoopAgent`, no asymmetric thinking, no sibling-file sweep or inline spec loop.
@@ -60,10 +59,10 @@ Generate Cell 1 or a filled-in copy of the canonical notebook (do **not** commit
 
 ```bash
 .venv/bin/python scripts/make_dryrun_cell1.py phase2_loop_refiner_v1 \
-  --notebook-out /tmp/dryrun_tejas_loop_refiner_v1.ipynb
+  --notebook-out /tmp/dryrun_loop_refiner_v1.ipynb
 ```
 
-Upload `/tmp/dryrun_tejas_loop_refiner_v1.ipynb` to Kaggle → GPU L4 ×4 · Internet Off → Save & Run All.
+Upload `/tmp/dryrun_loop_refiner_v1.ipynb` to Kaggle → GPU L4 ×4 · Internet Off → Save & Run All.
 Gate: beat `budgetfit_v9` (`8/17` on val18) with `0` polluted patches and `≤1` empty patches.
 
 ## Build Submission ZIP

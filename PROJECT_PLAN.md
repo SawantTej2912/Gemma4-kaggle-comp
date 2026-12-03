@@ -51,7 +51,7 @@ Handoff: [`kaggle_submissions/HOW_TO_SUBMIT_BASELINE.md`](kaggle_submissions/HOW
 | 2.8 | **Names-first single agent** | `kaggle_submissions/phase2_names_first_v1/` | **0.12** |
 | 2.9 | **Sequential pipeline** locator → fixer → reviewer | `kaggle_submissions/phase2_pipeline_v1/` (+ budget45, v2, v3, think2048, v2_big) | v1 **0.13**, budget45 **0.13**, v2 **0.01** (shared scratch file). Others val18 only |
 | 2.10 | **Parallel locator ensemble** | `kaggle_submissions/phase2_ensemble_v1/` | **0.10** |
-| 2.11 | Verify loop / critic / static / diff-guard | `phase2_rajesh_*`, `phase2_prathamesh_*`, `phase2_tejas_*` | On `main`. verify LB **0.15** (ref 58849093); Prathamesh/Tejas folders not LB-scored — not merge winners |
+| 2.11 | Verify loop / critic / static / diff-guard | `phase2_verify_loop_*`, `phase2_critic_*`, `phase2_static_*`, `phase2_diffguard_*` | On `main`. verify LB **0.15** (ref 58849093); other folders not LB-scored — not merge winners |
 | 2.7 | **Course hygiene** — score log, screenshots, member architectures | `logs/experiments/`, README, `evidence/EVIDENCE_TODO.md` | Through //; screenshot Nov 22 |
 | 2.12 | ** architectures** — self-check and bounded revert/retry | `kaggle_submissions/phase2_*/`, `experiments/fair_eval/` | Both LB **0.13** (refs 58966243 / 59032229); revert-retry local `val18` negative; evidence in `EVIDENCE_TODO.md` |
 

@@ -15,7 +15,7 @@
 | pipeline_v1 | 0.13 | val18 7/17 (v10-family 8/17 on the same tasks) | Rejected |
 | names_first_v1 / ensemble_v1 (arch 1 / 3) | 0.12 / 0.10 | — | Rejected |
 | fast_v3 / v4, retrieval_v2, multagent_v1, lora_v1 | 0.13 / 0.13 / 0.12 / 0.08 / 0.10 | — | Rejected |
-| verify loop (Tejas, , Prathamesh), critic , static check / diff-guard (Prathamesh), final_reproducible | — | not run | Not on `main`, no dry-run; cannot be chosen on evidence |
+| verify loop, critic, static check / diff-guard, final_reproducible | — | not run | Not on `main`, no dry-run; cannot be chosen on evidence |
 
 ## What the merged agent contains, and where each piece came from
 | Piece | Origin |

@@ -1,4 +1,4 @@
-# Phase 2 — diffguard_v1 (Prathamesh arch 3)
+# Phase 2 — diffguard_v1 
 
 **Architecture type:** Diff-guard SequentialAgent (new — not previously claimed)  
 **Parents:** Budget-Fit pacing (v9) + lessons from pipeline reviewer + v9 scratch-file risk  
@@ -26,4 +26,4 @@ Hypothesis: role-separated hygiene raises the fraction of clean library-only pat
 3. If Parallel/Sequential harness quirks appear in dry-run, prefer submitting arch 1 or 2 first (single `LlmAgent` is safer on LB).
 
 ## Owner / credit
-** Mankar** ([prathmesh0550](https://github.com/prathmesh0550)). On `main` (PR #23 / #35).
+On `main` (PR #23 / #35).

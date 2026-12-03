@@ -188,8 +188,8 @@ Kaggle allows **at most 5 members per competition team**, so we **cannot** put a
 
 | Kaggle team | Members (4 each) |
 |---|---|
-| **Data266-group4-A** | , , Sai , |
-| **Data266-group4-B** | , Mankar, , Tejas Nandkishor Sawant |
+| **Data266-group4-A** | 4 members |
+| **Data266-group4-B** | 4 members |
 
 This is **not** two course teams for grading. Scores below are Group 4 results; each Kaggle account still has its own 1 submit / day.
 

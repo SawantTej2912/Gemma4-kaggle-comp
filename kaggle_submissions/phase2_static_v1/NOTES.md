@@ -1,4 +1,4 @@
-# Phase 2 — static_v1 (Prathamesh arch 2)
+# Phase 2 — static_v1 
 
 **Architecture type:** Static analysis pass (open slot in `member_architectures.md`)  
 **Parent:** `phase2_budgetfit_v9` (Group 4 seat LB **0.17**)  
@@ -23,4 +23,4 @@ No mypy/pyright dependency (offline wheels may omit them). Stdlib `py_compile` +
 3. Upload (1/day); log score in `GROUP_STATUS.md` + `experiment_log.csv`
 
 ## Owner / credit
-** Mankar** ([prathmesh0550](https://github.com/prathmesh0550)). On `main` (PR #23 / #35).
+On `main` (PR #23 / #35).

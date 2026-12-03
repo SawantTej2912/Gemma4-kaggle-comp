@@ -1,4 +1,4 @@
-# phase2_verify_loop_v1_6min — Tejas arch 1. Parent: fast_v4 (LB 0.13).
+# phase2_verify_loop_v1_6min. Parent: fast_v4 (LB 0.13).
 # One change: capped edit→verify→retry loop (named pytest or /tmp repro).
 name: verify_loop_v1_6min_developer_agent
 model: gemma-4-31b-it-qat-w4a16-ct

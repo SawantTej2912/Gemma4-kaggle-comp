@@ -35,8 +35,8 @@ Keep `agent/merged/` as **unchanged v10**. Nothing that changed v10’s behaviou
 | revert_retry_v2 | | 0.13 (ref 59032229) | val18 5/17 vs fast_v3 9/17 (p=0.125), 0 retries | Rejected; tied fast/Self-Check, below v10 |
 | prathamesh_verify_loop / static / diffguard | Prathamesh | verify_loop **0.13** (ref 58636107) | no dry-run recorded | On `main` (PR #23); LB below v10 — not merge winner |
 | lean_v1 | Prathamesh | — | not LB submitted | On `main` (PR #41); v10 schema trim; not merge winner yet |
-| verify_loop_v1_6min | Tejas | 0.10 (ref 58326657) | — | Rejected; below v10 |
-| loop_refiner_v1 (LoopAgent) | Tejas | no score (Notebook Timeout, ref 59032526) | — | Rejected; do not resubmit as-is |
+| verify_loop_v1_6min | — | 0.10 (ref 58326657) | — | Rejected; below v10 |
+| loop_refiner_v1 (LoopAgent) | — | no score (Notebook Timeout, ref 59032526) | — | Rejected; do not resubmit as-is |
 
 **How to update this file:** edit the table row (Owner / LB / Local / Decision). Do **not** append a name list in prose.
 

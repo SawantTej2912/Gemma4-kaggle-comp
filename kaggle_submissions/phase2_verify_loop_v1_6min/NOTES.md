@@ -1,8 +1,7 @@
-# Phase 2 — verify_loop_v1_6min (Tejas, architecture 1)
+# Phase 2 — verify_loop_v1_6min
 
 **Status:** on `main` (PR #25) — not dry-run scored, not LB submitted.  
 **Parent:** `phase2_fast_v4` (LB **0.13**).  
-**Owner:** Tejas Nandkishor Sawant
 
 ## One change
 Keep fast_v4 tools, sampling, eval budget, and alias/may_v1 checklists. Replace the optional one-shot pytest step with a **capped patch verification loop**:

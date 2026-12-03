@@ -22,7 +22,7 @@
 | `phase2_lora_v2/` | **Phase 4** | LoRA | Own-traj adapter on v10 base (PR #17). Not LB submitted. |
 | `phase2_deadline_loop_v1/` | **Phase 4** | Deadline loop | fast_v4 seat package; zip `centhur_deadline_loop_v1_submission.zip` (submitted — score pending (Kaggle ref 59168189)); owner ; no Kaggle access — team submitted on his behalf |
 | `phase2_adaptive_v1/` | **Phase 4** | Adaptive routing | classify issue, then per-type plan; Budget-Fit budget; submitted — score pending; team submitted on his behalf |
-| `phase2_ameya_*` / `phase2_rajesh_*` / `phase2_prathamesh_*` / `phase2_tejas_*` / `phase2_*` / `phase2_ritika_*` | **Phase 2–3** | Member variants | See `GROUP_STATUS.md` + `member_architectures.md` |
+| `phase2_*` | **Phase 2–3** | Member variants | See `GROUP_STATUS.md` + `member_architectures.md` |
 | `evidence/` | After scores | — | Kaggle screenshots + checklist |
 | `HOW_TO_SUBMIT_BASELINE.md` | — | — | Zip + upload steps |
 | `HOW_TO_SUBMIT_LORA.md` | — | — | Large LoRA zip (≤3 GiB) submit path |

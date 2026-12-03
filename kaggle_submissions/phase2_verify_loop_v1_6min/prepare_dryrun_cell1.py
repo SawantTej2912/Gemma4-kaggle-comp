@@ -22,7 +22,7 @@ def main() -> None:
         "# Paste this entire file into dry-run Cell 1 (replace existing assignments).",
         f"SUBMISSION = {SUBMISSION!r}",
         "",
-        'DRY_RUN_GATE = "Gate: beat LB best 0.13. Tejas verify-loop v1 on fast_v4 base."',
+        'DRY_RUN_GATE = "Gate: beat LB best 0.13. Verify-loop v1 on fast_v4 base."',
         "",
         "TASK_IDS = [",
         " 'fastapi_11194',",

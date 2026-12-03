@@ -1,4 +1,4 @@
-# Tejas arch 2 — Asymmetric LoopAgent Refine-and-Complete.
+# Asymmetric LoopAgent Refine-and-Complete.
 # Stage 1 (fast_solver, think 2048, no submit_patch, no write_file): lean v10-style localization + fast first edit.
 # Stage 2 (refine_loop, LoopAgent max_iterations=2, think 4096): structural post-edit sibling-file sweep,
 # inline spec verification (no /tmp files), hygiene cleanup, repair loop, and submit_patch.

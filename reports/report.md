@@ -184,7 +184,7 @@ Minimal single-agent baseline: simple system prompt, core file/search/edit tools
 | post-edit critic | Critic via `agent_tool` | `phase2_critic_v1/` | Read-only reviewer after edit | critic v2 LB pending (ref 59180216); earlier val18 6/17 scratch pollution |
 | Prathamesh verify / static / diffguard | Verify / static / SequentialAgent | `phase2_prathamesh_*` | Budget-Fit v9 + TDD loop / compile gate / coder→guard | verify_loop LB **0.13** (ref **58636107**, Nov 20, ); static / diffguard on `main` (not LB submitted) |
 | Prathamesh Lean Schema Budget-Fit (arch 4) | Lean schema (6 tools) | `phase2_lean_v1/` | budgetfit_v10 prompt/budget; **removed graph tools** from `agent.yaml` (schema-size trim) | LB **0.17** (ref **59115368**, Nov 29, ); on `main` (PR #41) |
-| Tejas verify loop | Patch verification | `phase2_verify_loop_v1_6min/` | fast_v4 + capped edit→verify→retry | LB **0.10** (ref 58326657); do not resubmit |
+| Verify loop | Patch verification | `phase2_verify_loop_v1_6min/` | fast_v4 + capped edit→verify→retry | LB **0.10** (ref 58326657); do not resubmit |
 
 | Deadline loop | Fast loop seat | `phase2_deadline_loop_v1/` | same files as fast_v4; agent `deadline_loop_v1_developer_agent` | submitted — score pending (Kaggle ref 59168189); owner ; team submitted on his behalf (no Kaggle access) |
 | Self-Check | Final diff self-check | `phase2_selfcheck_v1/` | Bounded status/diff review before submit | two paired smoke runs; LB **0.13** (ref 58966243; merged PR #27) |
@@ -280,16 +280,16 @@ Group 4 public best: **0.18** (`phase2_budgetfit_v10_resubmit`, ref 58757014; = 
 | Nov 19 | Budget-Fit v2 | `phase2_budgetfit_v2_60turns/` | **0.15** | ref 58536963; no lift |
 | Nov 19 | Budget-Fit v10 rerun | `phase2_budgetfit_v10/` | **0.13** | ref 58534768; identical files to the 0.17 run |
 | Nov 20 | Budget-Fit v12 | `phase2_budgetfit_v12/` | **0.15** | ref 58597328 |
-| Nov 13 | Tejas verify loop | `phase2_verify_loop_v1_6min/` | **0.10** | ref 58326657; do not resubmit |
-| Nov 20 | Prathamesh verify loop | `phase2_verify_loop_v1_8min_a/` | **0.13** | ref **58636107** (Mankar); below v10 |
+| Nov 13 | Verify loop | `phase2_verify_loop_v1_6min/` | **0.10** | ref 58326657; do not resubmit |
+| Nov 20 | Verify loop | `phase2_verify_loop_v1_8min_a/` | **0.13** | ref **58636107**; below v10 |
 | Nov 23 | Budget-Fit v3 | `phase2_budgetfit_v10_resubmit/` | **0.18** | Group 4 public best (= v10); ref 58757014 |
 | Nov 23 | Budget-Fit v9 rerun | `phase2_budgetfit_v9/` | **0.15** | ref 58751212; identical files to the 0.17 run |
 | Nov 24 | verify loop | `phase2_verify_loop_v1_8min_b/` | **0.15** | ref 58849093; below v10 |
 | Nov 26 | static-analysis gate (v4) | `phase2_staticgate_v4/` | **0.15** | ref 58963575; below v3 |
 | Nov 26 | Self-Check | `phase2_selfcheck_v1/` | **0.13** | ref 58966243; score recorded by merged PR #27 |
-| Nov 27 | Tejas loop refiner | `phase2_loop_refiner_v1/` | no score: Notebook Timeout | ref 59032526; do not resubmit as-is |
+| Nov 27 | Loop refiner | `phase2_loop_refiner_v1/` | no score: Notebook Timeout | ref 59032526; do not resubmit as-is |
 | Nov 28 | Revert-and-Retry v2 | `phase2_revert_retry_v2/` | **0.13** | ref 59032229; local `val18` negative and separate |
-| Nov 29 | Prathamesh Lean Schema Budget-Fit | `phase2_lean_v1/` | **0.17** | ref **59115368** (Mankar); ties v9/v10 public seat |
+| Nov 29 | Lean Schema Budget-Fit | `phase2_lean_v1/` | **0.17** | ref **59115368**; ties v9/v10 public seat |
 | Nov 30 | Deadline loop | `phase2_deadline_loop_v1/` | submitted — score pending (Kaggle ref 59168189) | owner ; team submitted on his behalf (no Kaggle access); zip `centhur_deadline_loop_v1_submission.zip` |
 
 ### Result visualization (score deltas vs baseline)
@@ -314,8 +314,8 @@ Group 4 public best: **0.18** (`phase2_budgetfit_v10_resubmit`, ref 58757014; = 
 | Budget-Fit v3 | **+0.06** (Group 4 public best; v10 redraw) |
 | static-analysis gate (v4) | **+0.03** |
 | verify loop | **+0.03** |
-| Prathamesh verify loop | **+0.01** |
-| Prathamesh Lean Schema Budget-Fit | **+0.05** (ties v9/v10) |
+| Verify loop | **+0.01** |
+| Lean Schema Budget-Fit | **+0.05** (ties v9/v10) |
 | Self-Check | **+0.01** |
 | Revert-and-Retry v2 | **+0.01** |
 

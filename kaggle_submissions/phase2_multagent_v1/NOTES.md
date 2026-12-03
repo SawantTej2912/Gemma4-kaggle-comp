@@ -1,6 +1,5 @@
 
 **Architecture type:** Multi-agent pipeline (analyzer + coder design)  
-**Owner:**    
 **Status:** LB **0.08** (Nov 6, ref **58080069**) — below fast **0.13**. **Do not resubmit.**
 
 ## Design

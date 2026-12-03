@@ -1,8 +1,8 @@
-# Phase 2 — verify_loop_v1_8min_a (Prathamesh arch 1)
+# Phase 2 — verify_loop_v1_8min_a 
 
 **Architecture type:** Patch verification loop (open slot in `member_architectures.md`)  
 **Parent:** `phase2_budgetfit_v9` (Group 4 seat LB **0.17**)  
-**Status:** **LB 0.13** (ref **58636107**, submitted 2026-11-20 by Mankar). Below v10.
+**Status:** **LB 0.13** (ref **58636107**, submitted 2026-11-20). Below v10.
 
 ## Design decision (why)
 One-shot edit agents often leave edge cases red. Force an **edit → targeted test → re-edit** loop (max 3 cycles) so the patch is tightened against the failure signal before submit.
@@ -23,7 +23,6 @@ Tasks that almost-pass will convert if the agent sees the failing assertion and 
 3. Upload to Kaggle (1 submit/day). This competition does **not** use `submission.csv`.
 
 ## Owner / credit
-** Mankar** ([prathmesh0550](https://github.com/prathmesh0550)) — LB **0.13** (ref **58636107**, Nov 20).  
+ () — LB **0.13** (ref **58636107**, Nov 20).  
 For GitHub Contributors: set `git config user.email "prathamesh.0550@gmail.com"` (GitHub-linked). Do not use a `*.local` machine email.
 
-GitHub: `prathmesh0550`.

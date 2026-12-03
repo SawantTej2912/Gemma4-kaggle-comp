@@ -44,8 +44,8 @@ Course work is **one Group 4**. Kaggle caps teams at **5**, so we use two Kaggle
 | `phase2_revert_retry_v2` | Bounded safe revert-and-retry | **0.13** (ref 59032229); local `val18` negative and separate |
 | `phase2_verify_loop_v1_8min_a` | Verify loop (Prathamesh) | **0.13** (ref **58636107**, Nov 20) |
 | `phase2_static_v1` / `diffguard_v1` | Static / diff-guard (Prathamesh) | not submitted (on `main`) |
-| `phase2_lean_v1` | Lean Schema Budget-Fit (Prathamesh arch 4) | **0.17** (ref **59115368**, Nov 29) |
-| `phase2_verify_loop_v1_6min` | Patch verification loop (Tejas) | **0.10** (ref 58326657) |
+| `phase2_lean_v1` | Lean Schema Budget-Fit | **0.17** (ref **59115368**, Nov 29) |
+| `phase2_verify_loop_v1_6min` | Patch verification loop | **0.10** (ref 58326657) |
 | `phase2_lora_v2` | LoRA v2 (Phase 4) | not submitted (PR #17; A/B local in progress) |
 | `phase2_deadline_loop_v1` | Deadline loop v1 | submitted — score pending (Kaggle ref 59168189) |
 | `phase2_adaptive_v1` | Adaptive routing agent | submitted — score pending |
@@ -108,12 +108,12 @@ Final picks, Data266-group4-B: the Nov 30 screenshot above shows 0/2 selected, s
 | `phase2_critic_v2` | Post-edit critic v2 | | | Nov 30 | pending (ref 59180216); val18 9/17, 0 polluted | https://www.kaggle.com/code/rajeshparuchuri/group4-val18-rajesh-critic-v1 | latest (v2 import) |
 | `phase2_selfcheck_v1` | Final diff self-check | | (Data266-group4-A) | Nov 26 | **0.13** (ref 58966243); score recorded by merged PR #27 | [`submissions_api_2026-11-29.csv`](submissions_api_2026-11-29.csv) | — |
 | `phase2_revert_retry_v2` | Bounded safe revert-and-retry | | (Data266-group4-A) | Nov 28 | **0.13** (ref 59032229); local `val18` result remains separate | [`submissions_api_2026-11-29.csv`](submissions_api_2026-11-29.csv) | — |
-| `phase2_verify_loop_v1_8min_a` | Patch verification (Prathamesh arch 1) | | | Nov 20 | **0.13** (ref **58636107**) | below v10 | — |
-| `phase2_static_v1` | Static analysis (Prathamesh arch 2) | | — | — | not submitted; on `main` | — | — |
-| `phase2_diffguard_v1` | Diff-guard (Prathamesh arch 3) | | — | — | not submitted; on `main` | — | — |
-| `phase2_lean_v1` | Lean Schema Budget-Fit (Prathamesh arch 4) | | | Nov 29 | **0.17** | **59115368** | ties v9/v10; on `main` (PR #41) |
-| `phase2_verify_loop_v1_6min` | Patch verification (Tejas arch 1) | Tejas | Tejas | Nov 13 | **0.10** (ref 58326657) | — | — |
-| `phase2_loop_refiner_v1` | Asymmetric LoopAgent (Tejas arch 2) | Tejas | Tejas | Nov 27 | no score: Notebook Timeout (ref 59032526) | — | — |
+| `phase2_verify_loop_v1_8min_a` | Patch verification | | | Nov 20 | **0.13** (ref **58636107**) | below v10 | — |
+| `phase2_static_v1` | Static analysis | | — | — | not submitted; on `main` | — | — |
+| `phase2_diffguard_v1` | Diff-guard | | — | — | not submitted; on `main` | — | — |
+| `phase2_lean_v1` | Lean Schema Budget-Fit | | | Nov 29 | **0.17** | **59115368** | ties v9/v10; on `main` (PR #41) |
+| `phase2_verify_loop_v1_6min` | Patch verification | — | — | Nov 13 | **0.10** (ref 58326657) | — | — |
+| `phase2_loop_refiner_v1` | Asymmetric LoopAgent | — | — | Nov 27 | no score: Notebook Timeout (ref 59032526) | — | — |
 | `phase2_lora_v2` | LoRA v2 (Budget-Fit v10 base) | | — | — | not submitted; Phase 4 A/B in progress (PR #17) | — | — |
 | `phase2_deadline_loop_v1` | Deadline loop v1 | | | Nov 30 | had no Kaggle submit access; team submitted zip on his behalf — score pending (Kaggle ref 59168189); | API submission record | — |
 

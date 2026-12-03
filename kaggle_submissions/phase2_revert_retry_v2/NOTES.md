@@ -1,5 +1,4 @@
 
-**Owner:** Sai  
 **Course team:** DATA266 Group 4
 
 **Kaggle submission team:** Data266-group4-A
