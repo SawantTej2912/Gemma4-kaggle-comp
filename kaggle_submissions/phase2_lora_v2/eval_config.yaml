@@ -1,0 +1,7 @@
+# v10 budget with 7 min instead of 8: a LoRA adapter slows each step, and LoRA v1 timed out at 7 min / 40 calls.
+# Set the final value from the A/B mean seconds per task (see NOTES.md): keep 120 tasks x mean well under 12 h.
+evaluation:
+  timeout_seconds: 240
+  max_tool_calls: 28
+  max_time_minutes: 7
+  max_turns: 80

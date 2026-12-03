@@ -1,0 +1,9 @@
+# arch 3 v2 — ensemble_v1 with small locators (no read_file, 3 calls) to stop the parallel-stage crash.
+# Stage 1 (ParallelAgent): three read-only locators search three different ways at the same time.
+# Stage 2: the fixer picks the file by agreement between the three reports, edits, tests and submits.
+agent_class: SequentialAgent
+name: ensemble_v2_developer_agent
+description: Three parallel locators vote on the file, then one fixer edits and submits.
+sub_agents:
+  - config_path: sub_agents/locators.yaml
+  - config_path: sub_agents/fixer.yaml

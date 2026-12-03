@@ -1,0 +1,13 @@
+# Example matching shipped phase2_lora_v1 (LB 0.10 — do not resubmit).
+# Real submit folder: kaggle_submissions/phase2_lora_v1/
+name: lora_v1_developer_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+adapter: main_lora
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

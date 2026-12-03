@@ -1,0 +1,8 @@
+# Short thinking cap. 2048 plus a long prompt burned the 5 min budget on prompting_v1.
+temperature: 0.2
+top_p: 0.95
+top_k: 40
+max_output_tokens: 4096
+thinking_config:
+  thinking_budget: 512
+  include_thoughts: false

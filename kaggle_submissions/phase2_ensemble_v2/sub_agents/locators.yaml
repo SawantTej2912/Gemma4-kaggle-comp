@@ -1,0 +1,7 @@
+agent_class: ParallelAgent
+name: locators
+description: Runs the names, text and graph locators at the same time.
+sub_agents:
+  - config_path: names_locator.yaml
+  - config_path: grep_locator.yaml
+  - config_path: graph_locator.yaml

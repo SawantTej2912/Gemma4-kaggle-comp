@@ -1,0 +1,7 @@
+# One knob vs pipeline_v1 (0.13): 6.0 → 4.5 min and 30 → 26 tool calls per task,
+# so more of the ~120 hidden tasks finish inside the overall time cap.
+evaluation:
+  timeout_seconds: 120
+  max_tool_calls: 26
+  max_time_minutes: 4.5
+  max_turns: 40

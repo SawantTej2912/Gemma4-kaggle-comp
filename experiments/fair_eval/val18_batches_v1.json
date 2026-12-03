@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "evaluation_kind": "deterministic_batched_research_evaluation",
+  "task_set": "val18",
+  "reference": "phase2_fast_v3",
+  "candidate": "phase2_revert_retry_v2",
+  "excluded_task_ids": [
+    "fastapi_15785"
+  ],
+  "expected_valid_task_ids": [
+    "fastapi_9425",
+    "fastapi_11194",
+    "fastapi_13537",
+    "fastapi_14303",
+    "fastapi_14371",
+    "fastapi_14372",
+    "fastapi_14430",
+    "fastapi_14455",
+    "fastapi_14492",
+    "fastapi_14978",
+    "fastapi_15588",
+    "rich_3468",
+    "rich_3675",
+    "rich_3718",
+    "rich_3772",
+    "rich_3882",
+    "rich_4076"
+  ],
+  "batches": [
+    {
+      "batch_id": "batch_01",
+      "tasks": [
+        {"task_identifier": "fastapi_9425", "global_valid_index": 0, "canonical_val18_index": 0, "first_arm": "phase2_fast_v3"},
+        {"task_identifier": "fastapi_11194", "global_valid_index": 1, "canonical_val18_index": 1, "first_arm": "phase2_revert_retry_v2"},
+        {"task_identifier": "fastapi_13537", "global_valid_index": 2, "canonical_val18_index": 2, "first_arm": "phase2_fast_v3"}
+      ]
+    },
+    {
+      "batch_id": "batch_02",
+      "tasks": [
+        {"task_identifier": "fastapi_14303", "global_valid_index": 3, "canonical_val18_index": 3, "first_arm": "phase2_revert_retry_v2"},
+        {"task_identifier": "fastapi_14371", "global_valid_index": 4, "canonical_val18_index": 4, "first_arm": "phase2_fast_v3"},
+        {"task_identifier": "fastapi_14372", "global_valid_index": 5, "canonical_val18_index": 5, "first_arm": "phase2_revert_retry_v2"}
+      ]
+    },
+    {
+      "batch_id": "batch_03",
+      "tasks": [
+        {"task_identifier": "fastapi_14430", "global_valid_index": 6, "canonical_val18_index": 6, "first_arm": "phase2_fast_v3"},
+        {"task_identifier": "fastapi_14455", "global_valid_index": 7, "canonical_val18_index": 7, "first_arm": "phase2_revert_retry_v2"},
+        {"task_identifier": "fastapi_14492", "global_valid_index": 8, "canonical_val18_index": 8, "first_arm": "phase2_fast_v3"}
+      ]
+    },
+    {
+      "batch_id": "batch_04",
+      "tasks": [
+        {"task_identifier": "fastapi_14978", "global_valid_index": 9, "canonical_val18_index": 9, "first_arm": "phase2_revert_retry_v2"},
+        {"task_identifier": "fastapi_15588", "global_valid_index": 10, "canonical_val18_index": 10, "first_arm": "phase2_fast_v3"},
+        {"task_identifier": "rich_3468", "global_valid_index": 11, "canonical_val18_index": 12, "first_arm": "phase2_revert_retry_v2"}
+      ]
+    },
+    {
+      "batch_id": "batch_05",
+      "tasks": [
+        {"task_identifier": "rich_3675", "global_valid_index": 12, "canonical_val18_index": 13, "first_arm": "phase2_fast_v3"},
+        {"task_identifier": "rich_3718", "global_valid_index": 13, "canonical_val18_index": 14, "first_arm": "phase2_revert_retry_v2"},
+        {"task_identifier": "rich_3772", "global_valid_index": 14, "canonical_val18_index": 15, "first_arm": "phase2_fast_v3"}
+      ]
+    },
+    {
+      "batch_id": "batch_06",
+      "tasks": [
+        {"task_identifier": "rich_3882", "global_valid_index": 15, "canonical_val18_index": 16, "first_arm": "phase2_revert_retry_v2"},
+        {"task_identifier": "rich_4076", "global_valid_index": 16, "canonical_val18_index": 17, "first_arm": "phase2_fast_v3"}
+      ]
+    }
+  ]
+}

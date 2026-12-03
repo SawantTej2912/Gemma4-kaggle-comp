@@ -1,0 +1,8 @@
+name: patch_reviewer_agent
+description: "Read-only review of the current git diff. Input - CHANGED files and PACKAGE name (the issue comes from session state). Returns VERDICT APPROVE or FIX with numbered items."
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/reviewer.md
+tools:
+  - run_command
+  - read_file
+generate_content_config: !include ../configs/sampling_reviewer.yaml

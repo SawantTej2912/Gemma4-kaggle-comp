@@ -1,0 +1,7 @@
+# One knob vs fast_v1 (0.12): session time 5.0 → 6.0 minutes.
+# Tool calls stay 30. Temperature stays 0.2. Do not use the 15-call cap.
+evaluation:
+  timeout_seconds: 120
+  max_tool_calls: 30
+  max_time_minutes: 6.0
+  max_turns: 40

@@ -1,0 +1,8 @@
+temperature: 0.1
+top_p: 0.9
+top_k: 40
+# Analyzer prompts get huge from tool history — tiny output budget.
+max_output_tokens: 512
+thinking_config:
+  thinking_budget: 64
+  include_thoughts: false

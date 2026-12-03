@@ -1,0 +1,11 @@
+name: coder_agent
+description: Localize the bug and apply the minimal library edit. Does not submit.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/coder.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+output_key: fix_summary
+generate_content_config: !include ../configs/sampling.yaml

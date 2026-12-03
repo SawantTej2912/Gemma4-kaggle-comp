@@ -1,0 +1,8 @@
+# Phase 2.1 — match forum-stable sampling; thinking off for speed
+temperature: 0.2
+top_p: 0.95
+top_k: 40
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 2048
+  include_thoughts: false

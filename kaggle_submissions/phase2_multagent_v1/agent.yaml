@@ -1,0 +1,12 @@
+# LB-safe multi zip . No notebook AUTO-APPLY — self-contained like fast_v4.
+# Analyzer tool removed (dry-run never called it; caused context blow-ups).
+name: multagent_v1_developer_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

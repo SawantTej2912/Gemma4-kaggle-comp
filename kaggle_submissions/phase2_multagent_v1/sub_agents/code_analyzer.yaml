@@ -1,0 +1,8 @@
+name: code_analyzer_agent
+description: Read-only localization. Returns LOCATION, ROOT CAUSE, and FIX PLAN.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/analyzer.md
+tools:
+  - read_file
+  - search_similar_code
+generate_content_config: !include ../configs/sampling_analyzer.yaml

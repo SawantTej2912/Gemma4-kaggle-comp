@@ -1,0 +1,160 @@
+{
+  "owner": "",
+  "purpose": "Offline test-dependency repair for the fast_v3 versus selfcheck_v1 fair evaluation",
+  "status": "incomplete_until_download_and_verify_succeeds",
+  "target": {
+    "python": "CPython 3.13",
+    "python_version": "3.13",
+    "implementation": "cp",
+    "abis": ["cp313", "abi3", "none"],
+    "platform": "Linux x86_64",
+    "platform_tags": ["manylinux_2_17_x86_64", "manylinux2014_x86_64"],
+    "artifact_policy": "binary wheels only; all currently pinned artifacts are py3/py2.py3-none-any"
+  },
+  "packages": [
+    {
+      "name": "asttokens",
+      "version": "3.0.2",
+      "wheel": "asttokens-3.0.2-py3-none-any.whl",
+      "python": ">=3.8",
+      "sha256": "9da13157f5b28becde0bd374fc677dcd3c290614264eff096f167c469cd9f933",
+      "origin": "PyPI artifact embedded in notebooks/group4_kaggle_5task_dryrun.ipynb",
+      "purpose": "Required by inline-snapshot"
+    },
+    {
+      "name": "dirty-equals",
+      "version": "0.11",
+      "wheel": "dirty_equals-0.11-py3-none-any.whl",
+      "python": ">=3.9",
+      "sha256": "b1d7093273fc2f9be12f443a8ead954ef6daaf6746fd42ef3a5616433ee85286",
+      "origin": "PyPI artifact embedded in notebooks/group4_kaggle_5task_dryrun.ipynb",
+      "purpose": "FastAPI test helper; optional inline-snapshot integration"
+    },
+    {
+      "name": "executing",
+      "version": "2.2.1",
+      "wheel": "executing-2.2.1-py2.py3-none-any.whl",
+      "python": ">=3.8",
+      "sha256": "760643d3452b4d777d295bb167ccc74c64a81df23fb5e08eff250c425a4b2017",
+      "origin": "PyPI artifact embedded in notebooks/group4_kaggle_5task_dryrun.ipynb",
+      "purpose": "Required by inline-snapshot"
+    },
+    {
+      "name": "inline-snapshot",
+      "version": "0.35.4",
+      "wheel": "inline_snapshot-0.35.4-py3-none-any.whl",
+      "python": ">=3.9",
+      "sha256": "0ad221c1bc6fe4ce249f7c1c4131284099ecac1a5c1023aa7b1a95921c07265d",
+      "origin": "PyPI artifact embedded in notebooks/group4_kaggle_5task_dryrun.ipynb",
+      "purpose": "FastAPI snapshot-test support"
+    },
+    {
+      "name": "starlette",
+      "version": "0.52.1",
+      "wheel": "starlette-0.52.1-py3-none-any.whl",
+      "python": ">=3.10",
+      "sha256": "0029d43eb3d273bc4f83a08720b4912ea4b071087a3b48db01b7c839f7954d74",
+      "origin": "PyPI release 0.52.1",
+      "purpose": "Matches the test environment expected by the canonical notebook"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "wheel": "anyio-4.16.0-py3-none-any.whl",
+      "python": ">=3.10",
+      "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+      "origin": "PyPI release 4.16.0",
+      "purpose": "Required runtime dependency of Starlette 0.52.1"
+    },
+    {
+      "name": "pytest",
+      "version": "8.4.2",
+      "wheel": "pytest-8.4.2-py3-none-any.whl",
+      "python": ">=3.9",
+      "sha256": "872f880de3fc3a5bdc88a11b39c9710c3497a547cfa9320bc3c5e62fbf272e79",
+      "origin": "PyPI release 8.4.2",
+      "purpose": "Required by inline-snapshot"
+    },
+    {
+      "name": "rich",
+      "version": "14.2.0",
+      "wheel": "rich-14.2.0-py3-none-any.whl",
+      "python": ">=3.8",
+      "sha256": "76bc51fe2e57d2b1be1f96c524b890b816e334ab4c1e45888799bfaab0021edd",
+      "origin": "PyPI release 14.2.0",
+      "purpose": "Required by inline-snapshot"
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "wheel": "typing_extensions-4.16.0-py3-none-any.whl",
+      "python": ">=3.9",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "origin": "PyPI release 4.16.0",
+      "purpose": "Required by inline-snapshot and AnyIO 4.16.0 on Python < 3.15"
+    },
+    {
+      "name": "idna",
+      "version": "3.11",
+      "wheel": "idna-3.11-py3-none-any.whl",
+      "python": ">=3.8",
+      "sha256": "771a87f49d9defaf64091e6e6fe9c18d4833f140bd19464795bc32d966ca37ea",
+      "origin": "PyPI release 3.11",
+      "purpose": "Required by AnyIO"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.1.0",
+      "wheel": "iniconfig-2.1.0-py3-none-any.whl",
+      "python": ">=3.8",
+      "sha256": "9deba5723312380e77435581c6bf4935c94cbfab9b1ed33ef8d238ea168eb760",
+      "origin": "PyPI release 2.1.0",
+      "purpose": "Required by pytest"
+    },
+    {
+      "name": "packaging",
+      "version": "25.0",
+      "wheel": "packaging-25.0-py3-none-any.whl",
+      "python": ">=3.8",
+      "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+      "origin": "PyPI release 25.0",
+      "purpose": "Required by pytest and bundle validation"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.6.0",
+      "wheel": "pluggy-1.6.0-py3-none-any.whl",
+      "python": ">=3.9",
+      "sha256": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746",
+      "origin": "PyPI release 1.6.0",
+      "purpose": "Required by pytest"
+    },
+    {
+      "name": "pygments",
+      "version": "2.19.2",
+      "wheel": "pygments-2.19.2-py3-none-any.whl",
+      "python": ">=3.8",
+      "sha256": "86540386c03d588bb81d44bc3928634ff26449851e99741617ecb9037ee5ec0b",
+      "origin": "PyPI release 2.19.2",
+      "purpose": "Required by pytest and Rich"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.0.0",
+      "wheel": "markdown_it_py-4.0.0-py3-none-any.whl",
+      "python": ">=3.10",
+      "sha256": "87327c59b172c5011896038353a81343b6754500a08cd7a4973bb48c6d578147",
+      "origin": "PyPI release 4.0.0",
+      "purpose": "Required by Rich"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "wheel": "mdurl-0.1.2-py3-none-any.whl",
+      "python": ">=3.7",
+      "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+      "origin": "PyPI release 0.1.2",
+      "purpose": "Required by markdown-it-py"
+    }
+  ]
+}

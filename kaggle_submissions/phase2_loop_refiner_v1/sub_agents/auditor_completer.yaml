@@ -1,0 +1,12 @@
+name: auditor_completer_agent
+description: "Stage 2 loop auditor and completer. Sweeps missed sibling/call-site files, verifies inline against the issue spec, repairs if needed, cleans stray files, and calls submit_patch."
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/auditor_completer.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - submit_patch
+output_key: audit_state
+generate_content_config: !include ../configs/sampling.yaml

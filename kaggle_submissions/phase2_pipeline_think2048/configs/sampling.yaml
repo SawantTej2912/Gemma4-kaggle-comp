@@ -1,0 +1,8 @@
+# One knob vs pipeline_v1 (0.13): thinking_budget 512 → 2048 for all three stages.
+temperature: 0.2
+top_p: 0.95
+top_k: 40
+max_output_tokens: 4096
+thinking_config:
+  thinking_budget: 2048
+  include_thoughts: false

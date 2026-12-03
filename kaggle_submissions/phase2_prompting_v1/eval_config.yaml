@@ -1,0 +1,6 @@
+# Phase 2.1 — ~5 min/task band (avoid 8 min timeouts)
+evaluation:
+  timeout_seconds: 90
+  max_tool_calls: 28
+  max_time_minutes: 5.0
+  max_turns: 60

@@ -1,0 +1,8 @@
+name: grep_locator
+description: Read-only. Finds the file from error text and distinctive words in the issue.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/grep_locator.md
+tools:
+  - run_command
+output_key: grep_report
+generate_content_config: !include ../configs/sampling.yaml

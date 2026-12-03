@@ -1,0 +1,6 @@
+# Budget-Fit budget: best LB result (budgetfit_v9 / v10 = 0.17). Pair with thinking 4096 / output 8192 in configs/sampling.yaml.
+evaluation:
+  timeout_seconds: 240
+  max_tool_calls: 28
+  max_time_minutes: 8
+  max_turns: 80

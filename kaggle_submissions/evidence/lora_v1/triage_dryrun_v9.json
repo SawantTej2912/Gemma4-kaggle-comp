@@ -1,0 +1,101 @@
+[
+  {
+    "instance_id": "fastapi_11194",
+    "resolved": true,
+    "label": "PASS",
+    "patch_chars": 5922,
+    "patch_files": [
+      "fastapi/dependencies/utils.py",
+      "repro.py",
+      "repro_bytes.py",
+      "repro_complex.py"
+    ],
+    "polluted_scratch": true,
+    "clean_patch_chars": 974,
+    "clean_patch_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "tool_calls": 27,
+    "duration_seconds": 308.94342112999993,
+    "test_exit_code": 0,
+    "error": null
+  },
+  {
+    "instance_id": "fastapi_13537",
+    "resolved": true,
+    "label": "PASS",
+    "patch_chars": 5403,
+    "patch_files": [
+      "fastapi/dependencies/utils.py",
+      "repro.py",
+      "repro_2.py",
+      "repro_3.py"
+    ],
+    "polluted_scratch": true,
+    "clean_patch_chars": 826,
+    "clean_patch_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "tool_calls": 24,
+    "duration_seconds": 245.7040104780001,
+    "test_exit_code": 0,
+    "error": null
+  },
+  {
+    "instance_id": "fastapi_14186",
+    "resolved": false,
+    "label": "FAIL_verify_or_wrong_edit",
+    "patch_chars": 547,
+    "patch_files": [
+      "fastapi/_compat/v1.py"
+    ],
+    "polluted_scratch": false,
+    "clean_patch_chars": 547,
+    "clean_patch_files": [
+      "fastapi/_compat/v1.py"
+    ],
+    "tool_calls": 6,
+    "duration_seconds": 369.546921977,
+    "test_exit_code": 2,
+    "error": "Agent exceeded session timeout (6.0 min)"
+  },
+  {
+    "instance_id": "fastapi_14303",
+    "resolved": true,
+    "label": "PASS",
+    "patch_chars": 1808,
+    "patch_files": [
+      "fastapi/dependencies/utils.py",
+      "repro.py"
+    ],
+    "polluted_scratch": true,
+    "clean_patch_chars": 745,
+    "clean_patch_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "tool_calls": 4,
+    "duration_seconds": 354.1464328320001,
+    "test_exit_code": 0,
+    "error": null
+  },
+  {
+    "instance_id": "fastapi_14371",
+    "resolved": false,
+    "label": "FAIL_verify_or_wrong_edit",
+    "patch_chars": 1779,
+    "patch_files": [
+      "fastapi/dependencies/utils.py",
+      "fastapi/params.py"
+    ],
+    "polluted_scratch": false,
+    "clean_patch_chars": 1779,
+    "clean_patch_files": [
+      "fastapi/dependencies/utils.py",
+      "fastapi/params.py"
+    ],
+    "tool_calls": 26,
+    "duration_seconds": 180.59780511600002,
+    "test_exit_code": 1,
+    "error": null
+  }
+]

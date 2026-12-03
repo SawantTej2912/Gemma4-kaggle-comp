@@ -1,0 +1,9 @@
+name: names_locator
+description: Read-only. Finds the file from code names in the issue.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/names_locator.md
+tools:
+  - run_command
+  - read_file
+output_key: names_report
+generate_content_config: !include ../configs/sampling.yaml

@@ -1,0 +1,11 @@
+name: locator_agent
+description: Read-only. Finds the file and function to change and writes a short report.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/locator.md
+tools:
+  - run_command
+  - read_file
+  - get_code_neighbors
+  - search_similar_code
+output_key: location
+generate_content_config: !include ../configs/sampling.yaml

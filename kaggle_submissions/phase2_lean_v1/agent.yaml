@@ -1,0 +1,14 @@
+# Prathamesh arch 4 — Lean Schema Budget-Fit.
+# Same winning v10 prompt/budget; remove unused graph tool schemas so every
+# model request carries less tool JSON and more issue/code context.
+name: lean_v1
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

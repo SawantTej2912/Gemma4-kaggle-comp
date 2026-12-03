@@ -1,0 +1,9 @@
+# Budget-Fit sampling: more output and thinking room than our 4096 / 512.
+# include_thoughts stays false (thoughts are not needed in the history).
+temperature: 0.2
+top_p: 0.95
+top_k: 40
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: false

@@ -1,0 +1,9 @@
+name: graph_locator
+description: Read-only. Finds the file with the code graph and embedding tools.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/graph_locator.md
+tools:
+  - search_similar_code
+  - get_code_neighbors
+output_key: graph_report
+generate_content_config: !include ../configs/sampling.yaml

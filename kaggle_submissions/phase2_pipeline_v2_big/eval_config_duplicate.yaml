@@ -1,0 +1,7 @@
+# pipeline_v2 prompts with the public Budget-Fit budget (verracodeguacas, Apache 2.0; ~10/58 over 10 public runs):
+# 8 min, 28 calls, 80 turns, 240 s per command. Ours was 6 min / 30 calls / 40-60 turns / 120 s (LB 0.13).
+evaluation:
+  timeout_seconds: 240
+  max_tool_calls: 28
+  max_time_minutes: 8
+  max_turns: 80

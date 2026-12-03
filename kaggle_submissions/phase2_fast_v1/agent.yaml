@@ -1,0 +1,13 @@
+# Next Kaggle upload. Fast single agent after prompting_v1 scored 0.06.
+# Same six tools as the 0.12 baseline. No graph tools, no analyzer, no LoRA.
+name: fast_v1_developer_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

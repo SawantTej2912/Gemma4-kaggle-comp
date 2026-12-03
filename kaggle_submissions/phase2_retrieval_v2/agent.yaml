@@ -1,0 +1,14 @@
+# phase2_retrieval_v2 — fast_v4 hygiene + graph retrieval tools re-enabled.
+name: retrieval_v2_developer_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+  - get_code_subgraph
+generate_content_config: !include configs/sampling.yaml

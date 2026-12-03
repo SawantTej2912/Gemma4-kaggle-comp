@@ -1,0 +1,11 @@
+name: fast_solver_agent
+description: "Stage 1 solver. Localizes quickly and applies the primary minimal library edit. Does not submit; hands off to refine_loop."
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+output_key: initial_fix
+generate_content_config: !include ../configs/sampling_fast.yaml

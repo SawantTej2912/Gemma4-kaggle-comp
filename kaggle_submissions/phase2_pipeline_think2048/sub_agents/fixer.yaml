@@ -1,0 +1,10 @@
+name: fixer_agent
+description: Edits library code at the location from the locator. Does not submit.
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include ../prompts/fixer.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+output_key: fix_summary
+generate_content_config: !include ../configs/sampling.yaml

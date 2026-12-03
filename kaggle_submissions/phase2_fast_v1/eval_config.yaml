@@ -1,0 +1,7 @@
+# Same 5 min / 30 calls / 40 turns as the 0.12 baseline.
+# timeout_seconds is the per-command limit, not the session limit.
+evaluation:
+  timeout_seconds: 120
+  max_tool_calls: 30
+  max_time_minutes: 5.0
+  max_turns: 40

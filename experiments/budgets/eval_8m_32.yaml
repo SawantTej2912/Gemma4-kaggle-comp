@@ -1,0 +1,6 @@
+# 8 min / 32 calls: never submitted. 32 calls tested locally on budgetfit_v10 (val32 15/32 vs 16/32 at 28): no gain. Use eval_8m_28.yaml.
+evaluation:
+  timeout_seconds: 240
+  max_tool_calls: 32
+  max_time_minutes: 8.0
+  max_turns: 80

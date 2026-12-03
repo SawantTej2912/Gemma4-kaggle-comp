@@ -1,0 +1,11 @@
+# phase2_fast_v4 — Nov 1 LB zip. Dry-run 3/5 PASS + 5/5 clean; hard-task chases notebook-only.
+name: deadline_loop_v1_developer_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

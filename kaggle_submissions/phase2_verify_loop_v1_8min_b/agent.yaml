@@ -1,0 +1,17 @@
+# arch 2 — patch verification loop on the budgetfit_v9 base (LB 0.17).
+# One change vs v9 (prompt step 3): reproduce the issue with an INLINE check (python3 - <<'PY', no file),
+# then loop edit -> py_compile + recheck, up to 3 rounds. Tools, budget and sampling are identical to v9.
+name: swe_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+  - get_code_subgraph
+generate_content_config: !include configs/sampling.yaml

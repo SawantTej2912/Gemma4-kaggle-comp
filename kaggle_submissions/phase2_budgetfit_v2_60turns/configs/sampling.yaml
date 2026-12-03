@@ -1,0 +1,7 @@
+# Near-deterministic; slightly warmer than v1 (0.08) toward the 0.17 Budget-Fit setting (0.2).
+temperature: 0.12
+top_p: 0.95
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: true

@@ -1,0 +1,10 @@
+# arch 2 — fixed 3-stage pipeline: locator -> fixer -> reviewer.
+# Each stage is its own LlmAgent with its own tools; results pass through session state (output_key).
+# Differs from multagent_v1 (coder calls an analyzer as a tool): here the order is fixed, and a separate reviewer submits.
+agent_class: SequentialAgent
+name: pipeline_budget45_developer_agent
+description: Locate the bug, fix it, then review and submit.
+sub_agents:
+  - config_path: sub_agents/locator.yaml
+  - config_path: sub_agents/fixer.yaml
+  - config_path: sub_agents/reviewer.yaml

@@ -1,0 +1,6 @@
+# One knob vs fast_v1: max_tool_calls 30 → 15. Same 5 min session.
+evaluation:
+  timeout_seconds: 120
+  max_tool_calls: 15
+  max_time_minutes: 5.0
+  max_turns: 40

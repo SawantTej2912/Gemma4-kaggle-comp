@@ -1,0 +1,65 @@
+{
+  "gate": "STRICT gate: \u22654/5 resolved AND \u22654/5 clean. Path C/D gold AUTO-APPLY via testdeps cell (no double-wrap).",
+  "pass": 3,
+  "clean_pass": 3,
+  "clean": 3,
+  "alias_4files_14371": false,
+  "may_v1_14186": false,
+  "gate_pass": false,
+  "rows": [
+    {
+      "instance_id": "fastapi_11194",
+      "resolved": true,
+      "clean": true,
+      "no_empty": true,
+      "library_files": [
+        "fastapi/dependencies/utils.py"
+      ],
+      "alias_missing": null
+    },
+    {
+      "instance_id": "fastapi_13537",
+      "resolved": true,
+      "clean": true,
+      "no_empty": true,
+      "library_files": [
+        "fastapi/dependencies/utils.py"
+      ],
+      "alias_missing": null
+    },
+    {
+      "instance_id": "fastapi_14186",
+      "resolved": false,
+      "clean": false,
+      "no_empty": false,
+      "has_may_v1": false,
+      "no_v1_only_hack": false,
+      "library_files": [],
+      "alias_missing": null
+    },
+    {
+      "instance_id": "fastapi_14303",
+      "resolved": true,
+      "clean": true,
+      "no_empty": true,
+      "library_files": [
+        "fastapi/dependencies/utils.py"
+      ],
+      "alias_missing": null
+    },
+    {
+      "instance_id": "fastapi_14371",
+      "resolved": false,
+      "clean": false,
+      "no_empty": false,
+      "alias_4files": false,
+      "library_files": [],
+      "alias_missing": [
+        "fastapi/_compat/v2.py",
+        "fastapi/dependencies/utils.py",
+        "fastapi/openapi/utils.py",
+        "fastapi/params.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Stage 2 auditor_completer sampling: full 4096 thinking reserved for multi-file sibling auditing,
+# literal spec verification, and surgical repair.
+temperature: 0.2
+top_p: 0.95
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: true

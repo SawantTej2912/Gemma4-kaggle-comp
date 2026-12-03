@@ -1,0 +1,8 @@
+# Stage 1 fast_solver sampling: lighter thinking_budget (2048) lands the first library edit fast
+# without paying 4096 thinking on routine grep/read turns.
+temperature: 0.2
+top_p: 0.95
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 2048
+  include_thoughts: true

@@ -1,0 +1,21 @@
+# arch 3 v2 — coder + post-edit critic on the budgetfit_v9 base (LB 0.17).
+# v2 vs v1 (val18 6/17, 7 polluted): inline checks only, scratch cleanup before submit, reviewer <=2 calls, skip review after call 16.
+# One change vs v9: after the edit, the coder calls a read-only patch_reviewer once (agent_tool).
+# The reviewer checks diff vs issue, py_compile + import, and other call sites; returns APPROVE or <=3 FIX items.
+name: swe_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+  - get_code_subgraph
+  - agent_tool:
+      config_path: sub_agents/patch_reviewer.yaml
+      skip_summarization: true
+generate_content_config: !include configs/sampling.yaml

@@ -1,0 +1,7 @@
+# LB SAFE: ~12h / ~120 tasks ⇒ ≤5–6 min/task. LoRA is slower than base — do NOT use 7–8 min.
+# 7m/40 timed out on LB (ref 58114338, Notebook Timeout). Prefer 5.0 / 28–30.
+evaluation:
+  timeout_seconds: 120
+  max_tool_calls: 30
+  max_time_minutes: 5.0
+  max_turns: 40

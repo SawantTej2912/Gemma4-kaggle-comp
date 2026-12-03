@@ -1,0 +1,6 @@
+agent_class: LoopAgent
+name: refine_loop
+description: "Bounded post-edit refinement loop (max 2 passes): audit diff, sweep sibling files, verify inline against issue spec, repair if needed, and submit."
+max_iterations: 2
+sub_agents:
+  - config_path: auditor_completer.yaml

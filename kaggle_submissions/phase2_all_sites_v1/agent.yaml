@@ -1,0 +1,15 @@
+# arch 1, variant 1c — names_first_v1 plus an "all edit sites" step after the first edit.
+# Same tools, budget and sampling as v1. The graph tools move from file search (v1 step 2c) to finding the other sites.
+name: all_sites_v1_developer_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+generate_content_config: !include configs/sampling.yaml

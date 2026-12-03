@@ -1,0 +1,15 @@
+# arch 1 (single agent) — names_first_v1 prompt, unchanged, with the public Budget-Fit budget
+# (eval_config.yaml + configs/sampling.yaml). names_first_v1 scored LB 0.12 at 6 min / 512 thinking.
+name: names_first_big_developer_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+generate_content_config: !include configs/sampling.yaml

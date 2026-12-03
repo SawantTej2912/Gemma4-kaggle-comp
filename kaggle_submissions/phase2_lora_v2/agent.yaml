@@ -1,0 +1,16 @@
+# phase2_lora_v2: budgetfit_v10 (LB 0.17) + LoRA trained on our passing runs (notebooks/group4_lora_v2_train.ipynb)
+name: swe_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+adapter: main_lora
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+  - get_code_subgraph
+generate_content_config: !include configs/sampling.yaml

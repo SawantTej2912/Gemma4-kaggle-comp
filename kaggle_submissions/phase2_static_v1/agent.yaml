@@ -1,0 +1,17 @@
+# Prathamesh arch 2 — Static analysis pass.
+# Built on budgetfit_v9. After every edit, run py_compile + ast.parse; fix
+# syntax/import breakages before any pytest; then one targeted test → submit.
+name: static_v1
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+  - get_code_subgraph
+generate_content_config: !include configs/sampling.yaml

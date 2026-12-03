@@ -1,0 +1,10 @@
+# Prathamesh arch 3 — Diff-guard sequential pipeline.
+# Stage 1 coder: localize + edit + light verify (no submit).
+# Stage 2 guard: hygiene on git diff (drop scratch/tests), one correction, submit.
+# Addresses scratch-file pollution risk noted on budgetfit_v9 val32 runs.
+agent_class: SequentialAgent
+name: diffguard_v1
+description: Code the fix, then guard the diff and submit a clean library-only patch.
+sub_agents:
+  - config_path: sub_agents/coder.yaml
+  - config_path: sub_agents/guard.yaml

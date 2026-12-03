@@ -1,0 +1,7 @@
+# Phase 1 baseline budgets — leave headroom under the 12h total cap.
+# Tune later in Phase 2 experiments.
+evaluation:
+  timeout_seconds: 90
+  max_tool_calls: 30
+  max_time_minutes: 5.0
+  max_turns: 40

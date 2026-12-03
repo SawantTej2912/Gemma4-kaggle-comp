@@ -1,0 +1,16 @@
+# final_reproducible_v1 — single root repair agent for Kaggle submission.zip
+# Derived from team-best phase2_budgetfit_v9; one permitted Gemma 4 base model.
+name: phase2_budgetfit_v1_50turns_agent
+model: gemma-4-31b-it-qat-w4a16-ct
+instruction: !include prompts/system.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - get_code_neighbors
+  - search_similar_code
+  - get_code_subgraph
+generate_content_config: !include configs/sampling.yaml
